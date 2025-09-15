@@ -1,0 +1,394 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #f7fafc;
+  color: #222;
+}
+
+.navbar {
+  background: #77de9f;
+  color: #665c5c;
+  padding: 1.2rem 0;
+  box-shadow: 0 2px 8px rgba(44,187,99,0.09);
+}
+.nav-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #fff;
+  text-decoration: none;
+  gap: 12px;
+}
+.logo-img {
+  height: 44px;
+  width: auto;
+  border-radius: 7px;
+  background: white;
+  padding: 2px;
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.3rem;
+  margin: 0;
+  padding: 0;
+}
+.nav-links li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: border-bottom 0.2s;
+}
+.nav-links li a:hover {
+  border-bottom: 2px solid #fff;
+}
+
+.welcome-section {
+  position: relative;
+  min-height: 80vh;
+  background: url('web1.jpeg') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+}
+.welcome-section .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(46, 52, 49, 0.4);
+}
+.welcome-section .content {
+  position: relative;
+  z-index: 2;
+}
+
+.welcome-section h1 {
+  color: #fff;
+  font-size: 2.6rem;
+  background: rgba(255,255,255,0.20);
+  padding: 0.8em 1.2em;
+  border-radius: 15px;
+  display: inline-block;
+  margin-bottom: 1rem;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+.welcome-section h1 span {
+  color: #25ba67;
+  background: #fff;
+  padding: 0.1em 0.3em;
+  border-radius: 8px;
+}
+.welcome-section h2 {
+  color: #fff;
+  font-size: 1.3rem;
+  background: rgba(37,186,103,0.14);
+  padding: 0.6em 1em;
+  border-radius: 10px;
+  max-width: 540px;
+  margin: 0 auto;
+  font-weight: 500;
+}
+
+.about-section {
+  background: #fff;
+  padding: 60px 20px;
+  text-align: center;
+}
+.about-section h2 {
+  color: #25ba67;
+  font-size: 2rem;
+  margin-bottom: 1.2rem;
+  font-weight: 700;
+}
+.about-section p {
+  font-size: 1.13rem;
+  color: #333;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.courses-section {
+  background: #f0f4f8;
+  padding: 70px 0;
+  text-align: center;
+}
+.courses-section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 44px;
+  color: #25ba67;
+}
+.cards-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+.course-card {
+  background: white;
+  width: 260px;
+  padding: 30px 20px;
+  border-radius: 24px;
+  box-shadow: 0 6px 18px rgb(0 0 0 / 0.07);
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+.course-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgb(61 187 117 / 0.1);
+}
+.course-card h3 {
+  font-size: 1.29rem;
+  margin-bottom: 10px;
+  color: #25ba67;
+}
+.course-card p {
+  font-size: 1rem;
+  color: #555858;
+  line-height: 1.5;
+}
+
+.events-section {
+  padding: 70px 0;
+  max-width: 900px;
+  margin: 0 auto 30px auto;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgb(0 0 0 / 0.05);
+  text-align: center;
+}
+.events-section h2 {
+  font-size: 2.4rem;
+  margin-bottom: 25px;
+  color: #25ba67;
+}
+.events-list {
+  list-style: none;
+  font-size: 1.14rem;
+  color: #444;
+  max-width: 600px;
+  margin: 0 auto;
+  padding-left: 0;
+}
+.events-list li {
+  margin: 14px 0;
+  padding: 12px 20px;
+  background: #f0f4f8;
+  border-radius: 14px;
+  font-weight: 500;
+  box-shadow: 0 2px 10px rgb(0 0 0 / 0.05);
+}
+
+.stats-section {
+  background: #fff;
+  padding: 60px 0 60px 0;
+  text-align: center;
+}
+.stats-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+.stat-card {
+  background: #25ba67;
+  color: white;
+  padding: 38px 28px;
+  border-radius: 20px;
+  width: 220px;
+  margin: 7px 0;
+  box-shadow: 0 8px 15px rgba(25,186,90,0.13);
+}
+.stat-card h2 {
+  font-size: 2.2rem;
+}
+.stat-card p {
+  font-size: 1.08rem;
+  margin-top: 10px;
+  font-weight: 500;
+}
+
+.teachers-section {
+  padding: 70px 0;
+  text-align: center;
+}
+.teachers-section h2 {
+  font-size: 2.1rem;
+  margin-bottom: 20px;
+  color: #25ba67;
+}
+.teacher-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+.teacher-card {
+  background: white;
+  border-radius: 19px;
+  padding: 22px;
+  max-width: 195px;
+  box-shadow: 0 7px 15px rgb(0 0 0 / 0.07);
+  text-align: center;
+}
+.teacher-card img {
+  border-radius: 50%;
+  width: 120px;
+  height: 120px;
+  margin-bottom: 10px;
+  object-fit: cover;
+}
+.teacher-card h3 {
+  margin-bottom: 4px;
+  font-size: 1.1rem;
+  color: #25ba67;
+}
+.teacher-card p {
+  color: #444;
+  font-size: 1rem;
+}
+
+.location-section {
+  padding: 55px 0 50px 0;
+  background: #f9fefa;
+  text-align: center;
+}
+.location-section h2 {
+  font-size: 2rem;
+  color: #25ba67;
+  margin-bottom: 17px;
+}
+.locations-list {
+  margin-bottom: 20px;
+  font-size: 1.13rem;
+  color: #222;
+  letter-spacing: 1px;
+}
+.map-row {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 20px;
+}
+.map-column {
+  flex: 1 1 340px;
+  min-width: 320px;
+  max-width: 510px;
+}
+.map-column h3 {
+  font-size: 1.1rem;
+  color: #25ba67;
+  margin-bottom: 6px;
+}
+
+.contact-section {
+  padding: 55px 0 50px 0;
+  background: #ecf9f0;
+  text-align: center;
+}
+.contact-section h2 {
+  color: #25ba67;
+  font-size: 2rem;
+  margin-bottom: 1.2rem;
+  font-weight: 700;
+}
+.contact-section form {
+  background: #fff;
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 35px 25px 28px 25px;
+  border-radius: 18px;
+  box-shadow: 0 3px 25px rgba(25,158,93,.07);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.contact-section label {
+  font-size: 1rem;
+  color: #111a;
+  text-align: left;
+  margin-bottom: 2px;
+}
+.contact-section input,
+.contact-section textarea {
+  padding: 11px 10px;
+  font-size: 1rem;
+  border: 1px solid #bce6c1;
+  border-radius: 7px;
+  background: #f9fff9;
+  transition: border 0.2s;
+}
+.contact-section input:focus,
+.contact-section textarea:focus {
+  outline: none;
+  border-color: #25ba67;
+}
+.contact-section button {
+  background-color: #25ba67;
+  color: #fff;
+  font-size: 1.1rem;
+  padding: 12px 0;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: 600;
+  margin-top: 10px;
+  transition: background 0.2s;
+}
+.contact-section button:hover {
+  background: #23a05b;
+}
+
+footer {
+  background: #222831;
+  color: #fff;
+  padding: 25px 0;
+  text-align: center;
+  font-size: 1rem;
+  margin-top: 40px;
+}
+.footer-content p {
+  margin: 7px 0;
+}
+
+@media (max-width: 1100px) {
+  .map-row {
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+  }
+}
+@media (max-width: 900px) {
+  .stats-grid, .cards-grid, .teacher-grid { flex-direction: column; align-items: center; }
+  .locations-list { font-size: 1rem; }
+}
+@media (max-width: 768px) {
+  .nav-links {
+    flex-direction: column;
+    gap: 0.7rem;
+  }
+  .logo { font-size: 1.15rem; }
+  .logo-img { height: 34px; }
+  .welcome-section h1 {
+    font-size: 1.4rem;
+  }
+  .welcome-section h2 {
+    font-size: 0.98rem;
+    max-width: 97vw;
+    padding: 0.5em 0.3em;
+  }
+  .about-section, .contact-section, .events-section, .courses-section { padding: 32px 7px; }
+  .contact-section form { padding: 14px 3vw 12px 3vw; }
+  .map-row { gap: 12px; }
+  .map-column { min-width: 220px; }
+}
